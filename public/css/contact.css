@@ -1,0 +1,967 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css?family=Poppins:400,500,700,600|Open+Sans:400,700");
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+.newsletter-form {
+    position: relative !important;
+    max-width: 350px !important;
+}
+
+.newsletter-input {
+    width: 100% !important;
+    height: 50px !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 25px !important;
+    padding: 0 60px 0 20px !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 14px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    outline: none !important;
+    transition: border-color 0.3s ease !important;
+}
+
+.newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.newsletter-btn {
+    position: absolute !important;
+    right: 5px !important;
+    top: 60% !important;
+    transform: translateY(-50%) !important;
+    width: 40px !important;
+    height: 40px !important;
+    background: #ff8b36 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: background-color 0.3s ease !important;
+}
+
+.newsletter-btn:hover {
+    background: #e6743a !important;
+}
+
+.newsletter-btn img {
+    width: 16px !important;
+    height: 16px !important;
+}
+
+/* Contact Page Styles */
+.contact-page {
+  background-color: #fcfcfc;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+}
+
+.contact-wrapper {
+  background-color: #fcfcfc;
+  overflow-x: hidden;
+  width: 1920px;
+  height: 3089px;
+  position: relative;
+}
+
+.hero-section {
+  position: absolute;
+  width: 2013px;
+  height: 1774px;
+  top: 0;
+  left: 0;
+}
+
+.hero-bg {
+  position: absolute;
+  width: 1920px;
+  height: 810px;
+  top: 0;
+  left: 0;
+}
+
+.wave-bg {
+  position: absolute;
+  width: 1920px;
+  height: 245px;
+  top: 689px;
+  left: 0;
+}
+
+.create-account-btn {
+  position: absolute;
+  width: 185px;
+  height: 60px;
+  top: 98px;
+  left: 1630px;
+}
+
+.create-account-inner {
+  position: relative;
+  width: 183px;
+  height: 60px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.create-account-text {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  color: #2e343d;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.login-btn {
+  position: absolute;
+  width: 185px;
+  height: 60px;
+  top: 98px;
+  left: 1393px;
+}
+
+.login-inner {
+  position: relative;
+  width: 183px;
+  height: 60px;
+  border-radius: 8px;
+  border: 2px solid white;
+}
+
+.login-text {
+  position: absolute;
+  top: 16px;
+  left: 62px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  line-height: normal;
+}
+
+.logo {
+  position: absolute;
+  width: 248px;
+  height: 118px;
+  top: 78px;
+  left: 82px;
+  object-fit: cover;
+}
+
+.decorative-ellipse {
+  position: absolute;
+  width: 226px;
+  height: 233px;
+  top: 1541px;
+  left: 1664px;
+}
+
+.decorative-group {
+  position: absolute;
+  width: 106px;
+  height: 402px;
+  top: 1118px;
+  left: 146px;
+}
+
+.hero-title {
+  position: absolute;
+  width: 1000px;
+  top: 300px;
+  left: 460px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 700;
+  color: #fcfcfc;
+  font-size: 53px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  line-height: normal;
+}
+
+.form-container {
+  position: absolute;
+  width: 1799px;
+  height: 1168px;
+  top: 508px;
+  left: 214px;
+}
+
+.form-card {
+  position: absolute;
+  width: 1523px;
+  height: 1168px;
+  top: 0;
+  left: 0;
+  background-color: white;
+  border-radius: 30px;
+  box-shadow: 10px 24px 54px rgba(0, 0, 0, 0.04);
+}
+
+.form-field {
+  position: absolute;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #c3cad9;
+}
+
+.name-field {
+  width: 582px;
+  height: 82px;
+  top: 206px;
+  left: 154px;
+}
+
+.name-input-text {
+  position: absolute;
+  width: 138px;
+  top: 24px;
+  left: 28px;
+  color: black;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.field-label {
+  position: absolute;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  color: #003f7d;
+  font-size: 23px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.name-label {
+  width: 206px;
+  top: 157px;
+  left: 154px;
+}
+
+.phone-field {
+  width: 582px;
+  height: 81px;
+  top: 384px;
+  left: 154px;
+}
+
+.phone-placeholder {
+  position: absolute;
+  width: 177px;
+  top: 23px;
+  left: 28px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 500;
+  color: #959ead;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.phone-label {
+  width: 270px;
+  top: 334px;
+  left: 154px;
+}
+
+.issue-field {
+  width: 395px;
+  height: 81px;
+  top: 384px;
+  left: 780px;
+}
+
+.issue-text {
+  position: absolute;
+  width: 236px;
+  top: 23px;
+  left: 28px;
+  color: #183b56;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.dropdown-arrow {
+  position: absolute;
+  width: 15px;
+  top: 28px;
+  left: 346px;
+  transform: rotate(180deg);
+  font-family: 'Font Awesome 5 Free', Helvetica;
+  font-weight: 400;
+  color: #183b56;
+  font-size: 21px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.issue-label {
+  width: 287px;
+  top: 334px;
+  left: 780px;
+}
+
+.email-field {
+  width: 582px;
+  height: 82px;
+  top: 206px;
+  left: 780px;
+}
+
+.email-placeholder {
+  position: absolute;
+  width: 213px;
+  top: 24px;
+  left: 28px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 500;
+  color: #959ead;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.email-label {
+  width: 242px;
+  top: 157px;
+  left: 780px;
+}
+
+.message-section {
+  position: absolute;
+  width: 1208px;
+  height: 287px;
+  top: 471px;
+  left: 154px;
+}
+
+.message-container {
+  position: absolute;
+  width: 1208px;
+  height: 287px;
+  top: 0;
+  left: 0;
+}
+
+.message-field {
+  position: absolute;
+  width: 1208px;
+  height: 199px;
+  top: 88px;
+  left: 0;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #c3cad9;
+}
+
+.message-placeholder {
+  position: absolute;
+  width: 241px;
+  top: 113px;
+  left: 29px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 500;
+  color: #959ead;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.attachment-field {
+  position: absolute;
+  width: 395px;
+  height: 200px;
+  top: 0;
+  left: 626px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #c3cad9;
+}
+
+.message-label {
+  position: absolute;
+  width: 253px;
+  top: 40px;
+  left: 0;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  color: #003f7d;
+  font-size: 23px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.disclaimer {
+  position: absolute;
+  width: 1208px;
+  top: 781px;
+  left: 154px;
+  font-family: 'Open Sans', Helvetica;
+  font-weight: 400;
+  color: #5a7184;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.send-button {
+  position: absolute;
+  width: 225px;
+  height: 70px;
+  top: 906px;
+  left: 154px;
+  background-color: #003f7d;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.send-text {
+  position: absolute;
+  width: 155px;
+  top: 19px;
+  left: 35px;
+  font-family: 'Open Sans', Helvetica;
+  font-weight: 700;
+  color: white;
+  font-size: 21px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.nav-menu {
+  position: absolute;
+  top: 117px;
+  font-family: 'Poppins', Helvetica;
+  font-size: 22px;
+  color: white;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.nav-home {
+  width: 68px;
+  left: 397px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.nav-home span {
+  font-weight: 500;
+  letter-spacing: 0.11px;
+}
+
+.nav-course-selector {
+  width: 175px;
+  left: 520px;
+  font-weight: 500;
+}
+
+.nav-courses {
+  width: 103px;
+  left: 750px;
+  font-weight: 500;
+}
+
+.nav-faq {
+  width: 51px;
+  left: 1049px;
+  font-weight: 500;
+}
+
+.nav-contact {
+  width: 141px;
+  left: 1149px;
+  font-weight: 700;
+}
+
+.nav-pricing {
+  width: 124px;
+  left: 891px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.footer-section {
+  position: absolute;
+  width: 1920px;
+  height: 686px;
+  top: 2356px;
+  left: 0;
+  background: url('https://c.animaapp.com/mde8dvt6tXnG2d/img/nav-1.png');
+  background-size: 100% 100%;
+}
+
+.footer-logo {
+  position: absolute;
+  width: 232px;
+  height: 111px;
+  top: 115px;
+  left: 154px;
+}
+
+.footer-description {
+  position: absolute;
+  width: 743px;
+  top: 235px;
+  left: 154px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 22px;
+  letter-spacing: -0.3px;
+  line-height: normal;
+}
+
+.newsletter-title {
+  position: absolute;
+  width: 434px;
+  top: 403px;
+  left: 154px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  color: #f8eee7;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.contact-info {
+  position: absolute;
+  width: 388px;
+  height: 391px;
+  top: 129px;
+  left: 1515px;
+}
+
+.contact-address {
+  position: absolute;
+  width: 380px;
+  height: 243px;
+  top: 0;
+  left: 0;
+}
+
+.contact-icon {
+  position: absolute;
+  width: 31px;
+  height: 33px;
+  top: 94px;
+  left: 0;
+  overflow: hidden;
+}
+
+.contact-title {
+  position: absolute;
+  width: 220px;
+  top: 0;
+  left: 2px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  font-size: 38px;
+  letter-spacing: 0;
+  line-height: normal;
+  color: transparent;
+}
+
+.contact-title .white {
+  color: white;
+}
+
+.contact-title .orange {
+  color: #ff8b36;
+}
+
+.contact-address-text {
+  position: absolute;
+  width: 334px;
+  top: 89px;
+  left: 46px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 32.4px;
+}
+
+.email-info {
+  position: absolute;
+  width: 237px;
+  height: 110px;
+  top: 280px;
+  left: 46px;
+}
+
+.email-text {
+  position: absolute;
+  width: 237px;
+  top: 0;
+  left: 0;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 32.4px;
+}
+
+.phone-info {
+  position: absolute;
+  width: 237px;
+  top: 54px;
+  left: 0;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 32.4px;
+}
+
+.quick-links {
+  position: absolute;
+  width: 364px;
+  height: 319px;
+  top: 129px;
+  left: 1109px;
+}
+
+.quick-links-container {
+  position: relative;
+  width: 360px;
+  height: 319px;
+}
+
+.quick-links-title {
+  position: absolute;
+  width: 360px;
+  top: 0;
+  left: 0;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 600;
+  font-size: 38px;
+  letter-spacing: 0;
+  line-height: normal;
+  color: transparent;
+}
+
+.quick-links-title .white {
+  color: white;
+}
+
+.quick-links-title .light {
+  color: #f8eee7;
+}
+
+.quick-links-title .orange {
+  color: #ff8b36;
+}
+
+.links-list {
+  position: absolute;
+  width: 287px;
+  height: 230px;
+  top: 89px;
+  left: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.link-item {
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 32.4px;
+  width: 100%;
+}
+
+.newsletter-form {
+  position: absolute;
+  width: 463px;
+  height: 70px;
+  top: 482px;
+  left: 154px;
+  overflow: hidden;
+}
+
+.newsletter-container {
+  position: relative;
+  width: 465px;
+  height: 71px;
+  left: -1px;
+}
+
+.newsletter-bg {
+  position: absolute;
+  width: 465px;
+  height: 71px;
+  top: 0;
+  left: 0;
+}
+
+.newsletter-border {
+  position: absolute;
+  width: 465px;
+  height: 3px;
+  top: 67px;
+  left: 0;
+  background-color: white;
+  opacity: 0.1;
+}
+
+.newsletter-button {
+  position: absolute;
+  width: 80px;
+  height: 68px;
+  top: 0;
+  left: 384px;
+}
+
+.newsletter-btn-bg {
+  position: relative;
+  width: 82px;
+  height: 70px;
+  top: -1px;
+  left: -1px;
+  background-color: #f88048;
+  border-radius: 8px 8px 0 0;
+}
+
+.newsletter-input {
+  position: absolute;
+  width: 268px;
+  top: 18px;
+  left: 1px;
+  opacity: 0.5;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 20px;
+  letter-spacing: -0.2px;
+  line-height: normal;
+}
+
+.social-icons {
+  position: absolute;
+  top: 632px;
+}
+
+.social-facebook {
+  width: 8px;
+  height: 19px;
+  left: 1559px;
+  background: url('https://c.animaapp.com/mde8dvt6tXnG2d/img/path-2.svg');
+  background-size: 100% 100%;
+}
+
+.social-twitter {
+  width: 19px;
+  height: 17px;
+  left: 1595px;
+  background: url('https://c.animaapp.com/mde8dvt6tXnG2d/img/path-1.svg');
+  background-size: 100% 100%;
+}
+
+.social-instagram {
+  width: 19px;
+  height: 21px;
+  left: 1642px;
+}
+
+.social-linkedin {
+  width: 19px;
+  height: 18px;
+  left: 1688px;
+}
+
+.social-youtube {
+  width: 26px;
+  height: 20px;
+  left: 1735px;
+}
+
+.contact-cards {
+  position: relative;
+  top: 1879px;
+}
+
+
+.email-card {
+  position: absolute;
+  width: 199px;
+  left: 557px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 700;
+  color: #f98149;
+  font-size: 26px;
+  text-align: center;
+  letter-spacing: 0.2px;
+  line-height: 32px;
+  white-space: nowrap;
+}
+
+.email-description {
+  position: absolute;
+  width: 371px;
+  top: 50px;
+  left: 470px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: black;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.email-address {
+  position: absolute;
+  width: 274px;
+  top: 129px;
+  left: 519px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 700;
+  color: #003f7d;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 27.2px;
+  white-space: nowrap;
+}
+
+.call-card {
+  position: absolute;
+  width: 241px;
+  left: 1078px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 700;
+  color: #f98149;
+  font-size: 26px;
+  text-align: center;
+  letter-spacing: 0.2px;
+  line-height: 32px;
+  white-space: nowrap;
+}
+
+.call-description {
+  position: absolute;
+  width: 371px;
+  top: 50px;
+  left: 1012px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 400;
+  color: black;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28px;
+}
+
+.phone-number {
+  position: absolute;
+  width: 244px;
+  top: 129px;
+  left: 1075px;
+  font-family: 'Poppins', Helvetica;
+  font-weight: 700;
+  color: #003f7d;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 27.2px;
+  white-space: nowrap;
+}
+
+.email-icon {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  top: -110px; /* ارفعها أكثر */
+  left: 602px;
+  object-fit: cover;
+}
+
+.phone-icon {
+  position: absolute;
+  width: 136px;
+  height: 136px;
+  top: -140px; /* ارفعها أكثر */
+  left: 1135px;
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    width: 100%;
+    height: auto;
+  }
+  
+  .hero-section {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  
+  .hero-title {
+    width: 90%;
+    left: 5%;
+    font-size: 36px;
+  }
+  
+  .form-container {
+    width: 95%;
+    left: 2.5%;
+    height: auto;
+  }
+  
+  .form-card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+} 
